@@ -1,4 +1,3 @@
-# Pass Task 3.1: Wikis and Design Documents
 ## Overview
 Understanding and sharing the requirements for a project are a key influence in the
 success of any software solution. Game development teams often use a game design
