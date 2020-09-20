@@ -3,4 +3,7 @@
 
 _Table of Contents_:
 
--[Team and Title Details](Team-and-Title-Details)
+1. [Team and Title Details](Team-and-Title-Details)
+1. [Team and Title Details](Team-and-Title-Details)
+1. [Team and Title Details](Team-and-Title-Details)
+1. [Team and Title Details](Team-and-Title-Details)
