@@ -20,9 +20,10 @@ _Table of Contents_:
 2. [Overview of the gameplay](Overview-of-the-gameplay)
 3. [Game screens and flow](Game-screens-and-flow)
 
+<i>Showing the basic screens of the game and how a player can get between each such as the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc.</i>
 
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/GameScreenFlow.png" width= "700" height = "350">
 
-Show the basic screens of the game and how a player can get between each such as the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc.
 
 
 
