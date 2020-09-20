@@ -19,6 +19,14 @@ _Table of Contents_:
 1. [Team and Title Details](Team-and-Title-Details)
 2. [Overview of the gameplay](Overview-of-the-gameplay)
 3. [Game screens and flow](Game-screens-and-flow)
+
+
+
+Show the basic screens of the game and how a player can get between each such as the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc.
+
+
+
+
 4. [User Interface](User-Interface)
 5. [Gameplay](Gameplay)
 6. [Assests](Assets)
