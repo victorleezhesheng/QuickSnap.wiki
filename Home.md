@@ -71,7 +71,7 @@ _Table of Contents_:
 
 ## HUD
 > ### Main Screen
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/HUD.png" width= "700" height = "350">
 <p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
 <hr>
 
