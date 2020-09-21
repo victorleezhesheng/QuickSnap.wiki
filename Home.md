@@ -50,10 +50,10 @@ _Table of Contents_:
 <p>The <strong>Character Selection</strong> allows player to select and inspect the legends even the player have not unclocked them. Player can view the legends skills' description by <em>right clicking</em> the legends.</p>
 
 > ### Character Customization
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character-Customization.png" width= "400" height = "250">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Banner-Customization.png" width= "400" height = "250">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Emote.png" width= "400" height = "250">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Finisher.png" width= "400" height = "250">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character-Customization.png" width= "400" height = "175">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Banner-Customization.png" width= "400" height = "175">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Emote.png" width= "400" height = "175">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Finisher.png" width= "400" height = "175">
 <p>The <strong>Character Customization</strong> enable player to customize their legends with <strong>Legends Cosmetics</strong>(In-Game items) like <strong>Legend Skins</strong>, <strong>Banners</strong>, <strong>Emote</strong> and <strong>Finishers</strong>.</p>
 
 > ### Loadout Customization
