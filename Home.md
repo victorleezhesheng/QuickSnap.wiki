@@ -40,7 +40,7 @@ _Table of Contents_:
 
 <i>For any of the screens you have noted, describe the details. Be particular about the in-game interaction the player does. Note visual changes and sounds that would be played.</i>
 
-## User Interface
+#User Interface
 ### 1.Main Screen
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
 
@@ -53,7 +53,19 @@ _Table of Contents_:
 ### 4.Settings
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Settings.png" width= "700" height = "350">
 
-### 5.Store
+### 5.Character Selection
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character Selection.png" width= "700" height = "350">
+
+### 6.Character Customization
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character-Customization.png" width= "700" height = "350">
+
+### 7.Banner Customization
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Banner-Customization.png" width= "700" height = "350">
+
+### 8.Finisher
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Finisher.png" width= "700" height = "350">
+
+### 5.Character Selection
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
 <hr>
 <p><strong>Game screen</strong></p>
