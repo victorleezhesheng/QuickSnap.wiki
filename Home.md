@@ -54,7 +54,11 @@ _Table of Contents_:
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Banner-Customization.png" width= "400" height = "250">
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Emote.png" width= "400" height = "250">
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Finisher.png" width= "400" height = "250">
-<p>The <strong>Character Customization</strong> enable player to customize their legends with <strong>Cosmetics</strong>(In-Game items) like <strong>Legend Skins</strong>, <strong>Weapon Skins</strong>, <strong>Melee Weapon Skins</strong>, <strong>Weapon Charms</strong>, <strong>Skydive Trails</strong>, <strong>Finishers</strong>, <strong>Banners</strong>, <strong>Quips</strong>, <strong>Loading Screens</strong>, <strong>Music Packs</strong> and <strong>Holo-Sprays</strong>.</p>
+<p>The <strong>Character Customization</strong> enable player to customize their legends with <strong>Legends Cosmetics</strong>(In-Game items) like <strong>Legend Skins</strong>, <strong>Banners</strong>, <strong>Emote</strong> and <strong>Finishers</strong>.</p>
+
+> ### Loadout Customization
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Loadout.png" width= "700" height = "350">
+<p>The <strong>Loadout Customization</strong> enable player to customize their weapon with <strong>Weapon Cosmetics</strong>(In-Game items) like <strong>Weapon Skins</strong>, <strong>Melee Weapon Skins</strong>, <strong>Weapon Charms</strong>, <strong>Skydive Trails</strong>, <strong>Quips</strong>, <strong>Loading Screens</strong>, <strong>Music Packs</strong> and <strong>Holo-Sprays</strong>.</p>
 
 > ### Store
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Store.png" width= "700" height = "350">
