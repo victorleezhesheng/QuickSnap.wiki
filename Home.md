@@ -64,6 +64,15 @@ _Table of Contents_:
 > ### Character Customization
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character-Customization.png" width= "700" height = "350">
 <p>The <strong>Character Customization</strong> enable player to customize their legends with <strong>Cosmetics</strong>(In-Game items) like <strong>Legend Skins</strong>, <strong>Weapon Skins</strong>, <strong>Melee Weapon Skins</strong>, <strong>Weapon Charms</strong>, <strong>Skydive Trails</strong>, <strong>Finishers</strong>, <strong>Banners</strong>, <strong>Quips</strong>, <strong>Loading Screens</strong>, <strong>Music Packs</strong> and <strong>Holo-Sprays</strong>.</p>
+
+> ### Battle Pass
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Battle-Pass.png" width= "700" height = "350">
+<p>The <strong>Battle Pass</strong> is a system that offers players rewards for playing and completing <strong>challenges</strong> during a predetermined period of time called as a <strong><em>Season</em></strong>. There are two types of Passes available that can be purchased in the Battle Pass tab: <strong>Battle Pass</strong>: Unlock premium rewards up to the current Battle Pass level and <strong>Battle Pass Bundle</strong>: Get the Battle Pass, and unlock the next 25 levels for the season instsantly. If you have already played through the Battle PAss, purchasing this bundle will add twenty-five levels to the player's Battle Pass level.</p>
+
+## HUD
+> ### Main Screen
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
+<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
 <hr>
 
 
