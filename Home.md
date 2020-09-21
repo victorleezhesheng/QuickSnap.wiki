@@ -49,6 +49,10 @@ _Table of Contents_:
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Game-Mode.png" width= "700" height = "394">
 <p>There are currently five <strong>Game modes</strong> available in <strong>Apex Legends</strong>: <strong>Training</strong>, the <strong>Firing Range</strong>, <strong>Play Apex</strong> (Trios & Duos), <strong>Ranked Leagues</strong> and <strong>Armed and Dangerous</strong></p>
 
+> ### Match Summary
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/SummaryScreen.jpeg" width= "700" height = "394">
+<p>The <strong>Match Summary</strong> shows the statistic of player after a game, such as <strong>Squad Placed</strong>, <strong>Kills</strong>, <strong>Damage Dealt</strong>, <strong>Survival Time</strong>, <strong>Revive Given</strong> and <strong>Respawn Given</strong>.</p>
+
 > ### Character Selection
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character Selection.png" width= "700" height = "394">
 <p>The <strong>Character Selection</strong> allows player to select and inspect the legends even the player have not unclocked them. Player can view the legends skills' description by <em>right clicking</em> the legends.</p>
@@ -67,10 +71,6 @@ _Table of Contents_:
 > ### Store
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Store.png" width= "700" height = "394">
 <p>The <strong>Store</strong> is a place in the lobby where you can buy cosmetics, such as weapon or legend skins, legend banners and poses, weapon charms and Heirloom sets using <strong>Apex Coins</strong>, <strong>Legend Tokens</strong> or <strong>Heirloom Shards</strong>. </p>
-
-> ### Match Summary
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/SummaryScreen.jpeg" width= "700" height = "394">
-<p>The <strong>Match Summary</strong> shows the statistic of player after a game, such as <strong>Squad Placed</strong>, <strong>Kills</strong>, <strong>Damage Dealt</strong>, <strong>Survival Time</strong>, <strong>Revive Given</strong> and <strong>Respawn Given</strong>.</p>
 
 > ### Settings
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Settings.png" width= "700" height = "394">
