@@ -45,6 +45,10 @@ _Table of Contents_:
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
 <p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
 
+> ### Game Mode
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Game-Mode.png" width= "700" height = "350">
+<p>There are currently five <strong>Game modes</strong> available in <strong>Apex Legends</strong>: <strong>Training</strong>, the <strong>Firing Range</strong>, <strong>Play Apex</strong> (Trios & Duos), <strong>Ranked Leagues</strong> and <strong>Armed and Dangerous</strong></p>
+
 > ### Character Selection
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character Selection.png" width= "700" height = "350">
 <p>The <strong>Character Selection</strong> allows player to select and inspect the legends even the player have not unclocked them. Player can view the legends skills' description by <em>right clicking</em> the legends.</p>
