@@ -81,8 +81,20 @@ _Table of Contents_:
 <p>The <strong>Battle Pass</strong> is a system that offers players rewards for playing and completing <strong>challenges</strong> during a predetermined period of time called as a <strong><em>Season</em></strong>. There are two types of Passes available that can be purchased in the Battle Pass tab: <strong>Battle Pass</strong>: Unlock premium rewards up to the current Battle Pass level and <strong>Battle Pass Bundle</strong>: Get the Battle Pass, and unlock the next 25 levels for the season instsantly. If you have already played through the Battle PAss, purchasing this bundle will add twenty-five levels to the player's Battle Pass level.</p>
 
 ## HUD
-> ### Main Screen
+> ### Idle HUD
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/HUD.png" width= "700" height = "394">
+<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+
+> ### Damaged HUD
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/DamageScreen.png" width= "700" height = "394">
+<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+
+> ### Reviving HUD
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Reviving.png" width= "700" height = "394">
+<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+
+> ### Skill Activated HUD
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Active.png" width= "700" height = "394">
 <p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
 <hr>
 
