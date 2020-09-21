@@ -50,10 +50,10 @@ _Table of Contents_:
 <p>The <strong>Character Selection</strong> allows player to select and inspect the legends even the player have not unclocked them. Player can view the legends skills' description by <em>right clicking</em> the legends.</p>
 
 > ### Character Customization
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character-Customization.png" width= "450" height = "200">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Banner-Customization.png" width= "450" height = "200">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Emote.png" width= "450" height = "200">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Finisher.png" width= "450" height = "200">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character-Customization.png" width= "400" height = "250">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Banner-Customization.png" width= "400" height = "250">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Emote.png" width= "400" height = "250">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Finisher.png" width= "400" height = "250">
 <p>The <strong>Character Customization</strong> enable player to customize their legends with <strong>Cosmetics</strong>(In-Game items) like <strong>Legend Skins</strong>, <strong>Weapon Skins</strong>, <strong>Melee Weapon Skins</strong>, <strong>Weapon Charms</strong>, <strong>Skydive Trails</strong>, <strong>Finishers</strong>, <strong>Banners</strong>, <strong>Quips</strong>, <strong>Loading Screens</strong>, <strong>Music Packs</strong> and <strong>Holo-Sprays</strong>.</p>
 
 > ### Store
