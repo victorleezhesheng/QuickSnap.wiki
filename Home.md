@@ -43,19 +43,22 @@ _Table of Contents_:
 ## Menus 
 > ### Main Screen
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "394">
-<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+<p>This is the main page which allows the player to invite their friends and also interact with the others user interface.</p>
 
 > ### Game Mode
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Game-Mode.png" width= "700" height = "394">
 <p>There are currently five <strong>Game modes</strong> available in <strong>Apex Legends</strong>: <strong>Training</strong>, the <strong>Firing Range</strong>, <strong>Play Apex</strong> (Trios & Duos), <strong>Ranked Leagues</strong> and <strong>Armed and Dangerous</strong></p>
 
+
 > ### Match Summary
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/SummaryScreen.jpeg" width= "700" height = "394">
 <p>The <strong>Match Summary</strong> shows the statistic of player after a game, such as <strong>Squad Placed</strong>, <strong>Kills</strong>, <strong>Damage Dealt</strong>, <strong>Survival Time</strong>, <strong>Revive Given</strong> and <strong>Respawn Given</strong>.</p>
 
+
 > ### Character Selection
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character Selection.png" width= "700" height = "394">
 <p>The <strong>Character Selection</strong> allows player to select and inspect the legends even the player have not unclocked them. Player can view the legends skills' description by <em>right clicking</em> the legends.</p>
+
 
 > ### Character Customization
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character-Customization.png" width= "400" height = "225">
@@ -64,9 +67,11 @@ _Table of Contents_:
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Finisher.png" width= "400" height = "225">
 <p>The <strong>Character Customization</strong> enable player to customize their legends with <strong>Legends Cosmetics</strong>(In-Game items) like <strong>Legend Skins</strong>, <strong>Banners</strong>, <strong>Emote</strong> and <strong>Finishers</strong>.</p>
 
+
 > ### Loadout Customization
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Loadout.png" width= "700" height = "394">
 <p>The <strong>Loadout Customization</strong> enable player to customize their weapon with <strong>Weapon Cosmetics</strong>(In-Game items) like <strong>Weapon Skins</strong>, <strong>Melee Weapon Skins</strong>, <strong>Weapon Charms</strong>, <strong>Skydive Trails</strong>, <strong>Quips</strong>, <strong>Loading Screens</strong>, <strong>Music Packs</strong> and <strong>Holo-Sprays</strong>.</p>
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Loadout.png" width= "700" height = "394">
+
 
 > ### Store
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Store.png" width= "700" height = "394">
@@ -80,14 +85,19 @@ _Table of Contents_:
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Battle-Pass.png" width= "700" height = "394">
 <p>The <strong>Battle Pass</strong> is a system that offers players rewards for playing and completing <strong>challenges</strong> during a predetermined period of time called as a <strong><em>Season</em></strong>. There are two types of Passes available that can be purchased in the Battle Pass tab: <strong>Battle Pass</strong>: Unlock premium rewards up to the current Battle Pass level and <strong>Battle Pass Bundle</strong>: Get the Battle Pass, and unlock the next 25 levels for the season instsantly. If you have already played through the Battle PAss, purchasing this bundle will add twenty-five levels to the player's Battle Pass level.</p>
 
+
 ## HUD
+<p>In video gaming, the <strong>HUD</strong> (heads-up display) or status bar is the method by which information is visually relayed to the player as part of a game's user interface. It takes its name from the head-up displays used in modern aircraft.</p>
+
 > ### Idle HUD
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/HUD.png" width= "700" height = "394">
 <p>This is the <strong>Idle HUD</strong> that will be showing player's basic information of the character. For example, <strong>Health Point</strong>, <strong>Shield Point</strong>, <strong>Weapon</strong>, <strong>Weapon Ammo</strong>, as well as <strong>Casting Skills</strong></p>
 
+
 > ### Ultimate Skill Activated HUD
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Active.png" width= "700" height = "394">
 <p>This is the HUD Animation when <strong>Ultimate Skill</strong> casted. For your information, each character have different ultimate skill.</p>
+
 
 > ### Damaged HUD
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/DamageScreen.PNG" width= "700" height = "394">
@@ -109,10 +119,15 @@ _Table of Contents_:
 <i>Describe the mechanics or rules of the game. For example, what is the result of a player move, what is a legal move, and so on? Think about what events occur during gameplay, and what would be needed (such as rules, images, or sounds).</i>
 
 > ### Basic Gameplay
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/BasicMovement.gif" width= "700" height = "394">
+<p><strong>Apex Legends</strong> is a <strong>battle royale</strong> game where 20 squads of 3 players each pick playable character classes called Legends and airdrop from a flying ship over an arena: either <strong>Kings Canyon</strong> or <strong>World's Edge</strong>. On landing, they must search for weapons, gear, and other items to help them kill off the other teams while simultaneously staying inside of a shrinking safe-zone called <strong>The Ring</strong>. The last team still alive will be the winners.
+
+Each Legend has 3 abilities unique to them: a tactical ability that can be periodically activated and has a cooldown between uses, a passive ability that is always active, and an ultimate ability that can be used once charged. Ultimate abilities charge over time and can be sped up by using Ultimate Accelerants. Some legends also have Perks, that modify damage taken.
+
+Each player has 100 health, and when they take enough damage to reach 0, they will enter a downed state. While downed, they can move around and ping, and use a Knockdown Shield if they have one, but can not take other actions. A teammate can approach a downed player and spend 5 seconds reviving them. If the downed player takes enough additional damage or is not revived after enough time, they will be killed. Dead players can only return if one of their teammates collects a "banner" from their death box and brings it to a respawn beacon, which will call in a dropship that they will jump out of.</p>
 
 > ### Controls
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/BasicMovement.PNG" width= "800" height = "700">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/BasicMovement.PNG" width= "900" height = "1000">
+<p>These controls are for the default control scheme. Keyboard users can rebind most of these however player's desire.</p>
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/BasicMovement.gif" width= "700" height = "394">
 
 
