@@ -103,15 +103,20 @@ _Table of Contents_:
 
 <hr>
 
-5. [Gameplay](Gameplay)
+## 5. [Gameplay](Gameplay)
 
+
+<i>Describe the mechanics or rules of the game. For example, what is the result of a player move, what is a legal move, and so on? Think about what events occur during gameplay, and what would be needed (such as rules, images, or sounds).</i>
+
+> ### Basic Gameplay
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/BasicMovement.gif" width= "700" height = "394">
+
+> ### Controls
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/BasicMovement.PNG" width= "800" height = "700">
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/BasicMovement.gif" width= "700" height = "394">
 
 
-![](http://i.imgur.com/60bts.gif)
 
-![](https://j.gifs.com/VAR6YO.gif)
 
-![](https://j.gifs.com/VAR6YO.gif)
 
 6. [Assests](Assets)
