@@ -83,19 +83,23 @@ _Table of Contents_:
 ## HUD
 > ### Idle HUD
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/HUD.png" width= "700" height = "394">
-<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+<p>This is the <strong>Idle HUD</strong> that will be showing player's basic information of the character. For example, <strong>Health Point</strong>, <strong>Shield Point</strong>, <strong>Weapon</strong>, <strong>Weapon Ammo</strong>, as well as <strong>Casting Skills</strong></p>
 
-> ### Skill Activated HUD
+> ### Ultimate Skill Activated HUD
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Active.png" width= "700" height = "394">
-<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+<p>This is the HUD Animation when <strong>Ultimate Skill</strong> casted. For your information, each character have different ultimate skill.</p>
 
 > ### Damaged HUD
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/DamageScreen.png" width= "700" height = "394">
-<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/DamageScreen.PNG" width= "700" height = "394">
+<p>Apparently, this is the HUD when player got attacked or gain damage by others.</p>
 
 > ### Reviving HUD
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Reviving.png" width= "700" height = "394">
-<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Reviving.PNG" width= "700" height = "394">
+<p><strong>Reviving HUD</strong> will triggered when player trying to revive the teammate got knocked down.</p>
+
+> ### Weapon Colors HUD
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Weapon.PNG" width= "700" height = "394">
+<p><strong>Weapons</strong> are the primary methdod to deal damage to enemies. They included <strong>guns</strong> and <strong>grenades</strong>. All the weapons are classified into 4 groups, <strong>Energy</strong>, <strong>Shotgun</strong>, <strong>Light</strong> and <strong>Heavy</strong>. Each weapon will deal unique <strong>Damage</strong>, <strong>Fire Modes</strong>, <strong>Ammo</strong>, <strong>Mag Size</strong>, <strong>Weapon Sway</strong>, <strong>Spread</strong>, <strong>Recoil</strong> as long as <strong>RPM Acceleration</strong>.</p>
 
 <hr>
 
