@@ -12,13 +12,13 @@ To create a game design document using a collaborative format of a wiki.
 As a team, create a game design document using GitHub wiki pages.
 
 ***
-### Welcome to Apex Legends wiki
+# Welcome to Apex Legends wiki
 
 _Table of Contents_:
 
-1. [Team and Title Details](Team-and-Title-Details)
-2. [Overview of the gameplay](Overview-of-the-gameplay)
-3. [Game screens and flow](Game-screens-and-flow)
+## 1. [Team and Title Details](Team-and-Title-Details)
+## 2. [Overview of the gameplay](Overview-of-the-gameplay)
+## 3. [Game screens and flow](Game-screens-and-flow)
 
 <i>Showing the basic screens of the game and how a player can get between each such as the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc.</i>
 
@@ -36,45 +36,34 @@ _Table of Contents_:
 <hr>
 
 
-4. [User Interface](User-Interface)
+## 4. [User Interface](User-Interface)
 
 <i>For any of the screens you have noted, describe the details. Be particular about the in-game interaction the player does. Note visual changes and sounds that would be played.</i>
 
-#User Interface
-### 1.Main Screen
+## Menus 
+> ### Main Screen
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
 
-### 2.Store
+> ### Store
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Store.png" width= "700" height = "350">
 
-### 3.Match Summary
+> ### Match Summary
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/SummaryScreen.jpeg" width= "700" height = "350">
 
-### 4.Settings
+> ### Settings
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Settings.png" width= "700" height = "350">
 
-### 5.Character Selection
+> ### Character Selection
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character Selection.png" width= "700" height = "350">
 
-### 6.Character Customization
+> ### Character Customization
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Character-Customization.png" width= "700" height = "350">
 
-### 7.Banner Customization
+> ### Banner Customization
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Banner-Customization.png" width= "700" height = "350">
 
-### 8.Finisher
+> ### Finisher
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Finisher.png" width= "700" height = "350">
-
-### 5.Character Selection
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
-<hr>
-<p><strong>Game screen</strong></p>
-### 1.Main Screen
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/GameMode.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/Gameplay.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/SelectCharacter.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/SummaryScreen.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/Settings_Quit.jpeg" width= "350" height = "170">
 <hr>
 
 
