@@ -85,6 +85,10 @@ _Table of Contents_:
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/HUD.png" width= "700" height = "394">
 <p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
 
+> ### Skill Activated HUD
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Active.png" width= "700" height = "394">
+<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
+
 > ### Damaged HUD
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/DamageScreen.png" width= "700" height = "394">
 <p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
@@ -93,9 +97,6 @@ _Table of Contents_:
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Reviving.png" width= "700" height = "394">
 <p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
 
-> ### Skill Activated HUD
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Active.png" width= "700" height = "394">
-<p>This is the main page which allows the player to invite their friends and also interact with others user interface.</p>
 <hr>
 
 
