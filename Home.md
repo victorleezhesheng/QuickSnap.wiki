@@ -37,5 +37,34 @@ _Table of Contents_:
 
 
 4. [User Interface](User-Interface)
+
+<i>For any of the screens you have noted, describe the details. Be particular about the in-game interaction the player does. Note visual changes and sounds that would be played.</i>
+
+## User Interface
+### 1.Main Screen
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
+
+### 2.Store
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Store.png" width= "700" height = "350">
+
+### 3.Match Summary
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/SummaryScreen.jpeg" width= "700" height = "350">
+
+### 4.Settings
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Settings.png" width= "700" height = "350">
+
+### 5.Store
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.png" width= "700" height = "350">
+<hr>
+<p><strong>Game screen</strong></p>
+### 1.Main Screen
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/GameMode.jpeg" width= "350" height = "170">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/Gameplay.jpeg" width= "350" height = "170">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/SelectCharacter.jpeg" width= "350" height = "170">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/SummaryScreen.jpeg" width= "350" height = "170">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/Settings_Quit.jpeg" width= "350" height = "170">
+<hr>
+
+
 5. [Gameplay](Gameplay)
 6. [Assests](Assets)
