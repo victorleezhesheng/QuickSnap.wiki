@@ -103,6 +103,15 @@ _Table of Contents_:
 
 <hr>
 
-
 5. [Gameplay](Gameplay)
+
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/BasicMovement.gif" width= "700" height = "394">
+
+
+![](http://i.imgur.com/60bts.gif)
+
+![](https://j.gifs.com/VAR6YO.gif)
+
+![](https://j.gifs.com/VAR6YO.gif)
+
 6. [Assests](Assets)
