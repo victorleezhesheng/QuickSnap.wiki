@@ -174,3 +174,7 @@ Decades ago, an explosion in one of the towers covered the surrounding area in a
 <p><strong>Loot</strong> refers to the wide array of items available to find in any match. <strong>Loot</strong> can be found scattered around the map, usually placed on the ground or found in <strong>Supply Bins</strong>, though there are many other, more rare containers for higher-tier items.
 
 Item rarity is denoted by their color; Level 1, Level 2, Level 3, Level 4, and Level 5. Each zone on the map is designated Low Tier, Mid Tier, or High Tier, indicating the probability of finding higher-tier items.</p>
+
+> ## Audio (Main)
+[Audio](https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.mp3)
+
