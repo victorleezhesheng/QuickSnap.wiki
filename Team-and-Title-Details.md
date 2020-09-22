@@ -1,12 +1,12 @@
 
 
-## ### Lee Zhe Sheng
+## Lee Zhe Sheng
 ### Team Leader
 
-## ### Jonathan Lee Wei Han
+## Jonathan Lee Wei Han
 ### UI Coder
 
-## ### Evander Lewis Chin
+## Evander Lewis Chin
 ### Game Developer
 
 # Game Title: Apex Legends
