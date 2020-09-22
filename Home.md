@@ -136,3 +136,28 @@ Each player has 100 health, and when they take enough damage to reach 0, they wi
 
 
 6. [Assests](Assets)
+> ## Universal Map
+<p>Universal Map Features are Features found in both <strong>Kings Canyon</strong> and <strong>World's Edge</strong>.</p>
+
+> ### Kings Canyon
+<p></p>
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/KingsCanyon-1.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/KingsCanyon-2.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/KingsCanyon-3.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/KingsCanyon-4.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/KingsCanyon-5.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/KingsCanyon-6.jpg" width= "400" height = "225">
+<p><strong>Kings Canyon</strong> is a map for Apex Legends located in the planet Solace.
+
+It features an abundance of areas varying from military facilities to slums, with a river dividing it down the middle. It is an island filled with Creatures, and surrounded by water on all sides, with hazardous cliffs that drop to the sea level below.
+
+Different versions of the map have been reused multiple times during its absence from the permanent playlist. A night-time version of the map was also made available during the <strong>Shadowfall</strong> limited-time mode and the <strong>Grand Soirée</strong> event's Kings Canyon Nighttime game mode.</p>
+
+> ### World's Edge
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/WorldEdge-1.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/WorldEdge-2.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/WorldEdge-3.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/WorldEdge-4.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/WorldEdge-5.jpg" width= "400" height = "225">
+<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/WorldEdge-6.jpg" width= "400" height = "225">
+<p>The once uninhabitable world of Talos became a hotbed of IMC activity when a rare mineral compound was discovered beneath its surface. Heat-reducing towers were built to super-cool its natural lava flows, and the town of <strong>World’s Edge</strong> grew around them. Decades ago, an explosion in one of the towers covered the surrounding area in a lethal flash freeze. Today, <strong>World’s Edge</strong> is deserted, its borders inhabited by a small community of hunters who reportedly spurn modern technology.</p>
