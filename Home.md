@@ -16,32 +16,15 @@ As a team, create a game design document using GitHub wiki pages.
 
 _Table of Contents_:
 
-## 1. [Team and Title Details](Team-and-Title-Details)
-## 2. [Overview of the gameplay](Overview-of-the-gameplay)
-## 3. [Game screens and flow](Game-screens-and-flow)
+### 1. [Team and Title Details](Team-and-Title-Details)
+### 2. [Overview of the gameplay](Overview-of-the-gameplay)
+### 3. [Game screens and flow](Game-screens-and-flow)
 
-<i>Showing the basic screens of the game and how a player can get between each such as the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc.</i>
+### 4. [User Interface](User-Interface)
 
-> ### Game Flow
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/GameScreenFlow.png" width= "700" height = "350">
-<hr>
+### 5. [Gameplay](Gameplay)
 
-> ### Game Screen
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/GameScreen.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/MainScreen.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/GameMode.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/Gameplay.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/SelectCharacter.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/SummaryScreen.jpeg" width= "350" height = "170">
-<img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/Settings_Quit.jpeg" width= "350" height = "170">
-<hr>
-
-
-## 4. [User Interface](User-Interface)
-
-## 5. [Gameplay](Gameplay)
-
-## 6. [Assests](Assets)
+### 6. [Assests](Assets)
 
 
 
