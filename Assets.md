@@ -41,4 +41,33 @@ Decades ago, an explosion in one of the towers covered the surrounding area in a
 Item rarity is denoted by their color; Level 1, Level 2, Level 3, Level 4, and Level 5. Each zone on the map is designated Low Tier, Mid Tier, or High Tier, indicating the probability of finding higher-tier items.</p>
 
 > ## Audio (Main)
-[Main Menu](https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.mp3)
+#### [Main Menu](https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.mp3)
+
+> ## Character Audio
+#### [Annoucement](https://lilliill.ililllliliillilliliil.li/partial/0s_to_8s_Characters_and_Voice_Actors_Apex_Legend.mp3)
+
+#### [Bangalore](https://iil.lillilliiil.li/partial/8s_to_14_5s_Characters_and_Voice_Actors_Apex_Leg.mp3 )
+
+#### [Bloodhound](https://iil.ililllliliillilliliil.li/partial/15s_to_21s_Characters_and_Voice_Actors_Apex_Lege.mp3)
+
+#### [Caustic](https://lliliii.lillill.li/partial/21s_to_31s_Characters_and_Voice_Actors_Apex_Lege.mp3)
+
+#### [Cryopto](https://iil.lillilliiil.li/partial/31s_to_37s_Characters_and_Voice_Actors_Apex_Lege.mp3)
+
+#### [Gibraltar](https://iil.lillilliiil.li/partial/8s_to_14_5s_Characters_and_Voice_Actors_Apex_Leg.mp3 )
+
+#### [Bangalore](https://iil.lillill.li/partial/37_5s_to_43s_Characters_and_Voice_Actors_Apex_Le.mp3)
+
+#### [Lifeline](https://iil.ililllliliillilliliil.li/partial/43s_to_48s_Characters_and_Voice_Actors_Apex_Lege.mp3)
+
+#### [Mirage](https://llli.ililllliliillilliliil.li/partial/48s_to_53_5s_Characters_and_Voice_Actors_Apex_Le.mp3)
+
+#### [Octane](https://llli.ililllliliillilliliil.li/partial/53_5s_to_59_5s_Characters_and_Voice_Actors_Apex_.mp3)
+
+#### [Path finder](https://iil.ililllliliillilliliil.li/partial/59_5s_to_64_5s_Characters_and_Voice_Actors_Apex_.mp3)
+
+#### [Revenant](https://iil.lillilliiil.li/partial/64_5s_to_72s_Characters_and_Voice_Actors_Apex_Le.mp3)
+
+#### [Wattson](https://lilliill.ililllliliillilliliil.li/partial/72s_to_78_5s_Characters_and_Voice_Actors_Apex_Le.mp3)
+
+#### [Wraith](https://iil.lillilliiil.li/partial/78_5s_to_83_5s_Characters_and_Voice_Actors_Apex_.mp3)
