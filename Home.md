@@ -135,7 +135,7 @@ Each player has 100 health, and when they take enough damage to reach 0, they wi
 
 
 
-6. [Assests](Assets)
+## 6. [Assests](Assets)
 > ## Universal Map
 <p>Universal Map Features are Features found in both <strong>Kings Canyon</strong> and <strong>World's Edge</strong>.</p>
 
