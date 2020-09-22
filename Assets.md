@@ -1,5 +1,5 @@
-List what assets are needed. This includes images and sounds. There is no need
-for actual images, just a clear list of what is needed.
+<i>List what assets are needed. This includes images and sounds. There is no need
+for actual images, just a clear list of what is needed.</i>
 
 > ## Universal Map
 <p>Universal Map Features are Features found in both <strong>Kings Canyon</strong> and <strong>World's Edge</strong>.</p>
