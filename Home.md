@@ -176,5 +176,5 @@ Decades ago, an explosion in one of the towers covered the surrounding area in a
 Item rarity is denoted by their color; Level 1, Level 2, Level 3, Level 4, and Level 5. Each zone on the map is designated Low Tier, Mid Tier, or High Tier, indicating the probability of finding higher-tier items.</p>
 
 > ## Audio (Main)
-[Audio](https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.mp3)
+[Main Menu](https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.mp3)
 
