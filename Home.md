@@ -25,6 +25,7 @@ _Table of Contents_:
 > ### Game Flow
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/GameScreenFlow.png" width= "700" height = "350">
 <hr>
+
 > ### Game Screen
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/GameScreen.jpeg" width= "350" height = "170">
 <img src = "https://github.com/victorleezhesheng/QuickSnap/blob/master/ingame_images/MainScreen.jpeg" width= "350" height = "170">
