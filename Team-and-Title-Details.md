@@ -1,1 +1,12 @@
-Note who is in your team, a short profile of each team member (with photo), and the title of the game.
+
+
+## ### Lee Zhe Sheng
+### Team Leader
+
+## ### Jonathan Lee Wei Han
+### UI Coder
+
+## ### Evander Lewis Chin
+### Game Developer
+
+# Game Title: Apex Legends
