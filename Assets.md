@@ -44,7 +44,7 @@ Item rarity is denoted by their color; Level 1, Level 2, Level 3, Level 4, and L
 #### [Main Menu](https://github.com/victorleezhesheng/QuickSnap/blob/master/github-wiki/resources/user-interface/Main.mp3)
 
 > ## Character Audio
-#### [Annoucement](https://lilliill.ililllliliillilliliil.li/partial/0s_to_8s_Characters_and_Voice_Actors_Apex_Legend.mp3)
+#### [Annoucement](https://iil.lillill.li/partial/0s_to_8s_Characters_and_Voice_Actors_Apex_Legend.mp3)
 
 #### [Bangalore](https://iil.lillilliiil.li/partial/8s_to_14_5s_Characters_and_Voice_Actors_Apex_Leg.mp3 )
 
